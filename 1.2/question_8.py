@@ -25,4 +25,4 @@ except ValueError:
 
 print("Result:", result)
 
-#To Know wheter b is zero at show it as error ZeroDivisionError should be used
+#To Know wheter b is zero to show it as error ZeroDivisionError should be used
